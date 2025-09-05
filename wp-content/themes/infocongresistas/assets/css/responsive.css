@@ -1,0 +1,562 @@
+@media (min-width: 811px) {
+  body.category-2 .who-top .who-box {
+    min-height: 156px;
+  }
+
+  body.category-2 .who-top .who-box {
+    background-size: 66px auto;
+    background-position: 98% 78%;
+  }
+
+  body.category-2 .who-top .who-box .logo {
+    top: 11px;
+    right: 22px;
+  }
+
+  .swiper-tags .swiper-slide,
+  .swiper-tags .ssw-dyn2 {
+    width: auto !important;
+    display: block !important;
+  }
+
+  .list-partidos .ssw3-dyn1,
+  .list-partidos .ssw3-dyn2 {
+    width: 100% !important;
+
+  }
+
+  /* .list-partidos .ssw3-dyn2 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .list-partidos .ssw3-dyn2 .partido-item {  
+    flex-basis: 31.8%;
+    height: 121px;
+    padding: 0;
+  } */
+
+  .list-partidos .swiper-wrapper,
+  .content-tags .swiper-wrapper {
+    transform: none !important;
+  }
+}
+
+@media (min-width: 767px) {
+  
+  .style-btn-return-back {
+    height: 41px;
+    width: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #d2e4e0; */
+    background-color: rgba(210,228,224, .25);
+    box-shadow: 0 1px 1px rgba(0,0,0,.1);
+    border-radius: 10px;
+    transition: all .2s ease;
+  }
+
+  .return-view.style-btn-return-back {
+    width: 112px;
+    text-decoration: none !important;
+    background-position: 13px center;
+  }
+
+  .style-btn-return-back:hover {
+    background-color: #d2e4e0;
+  }
+}
+
+@media (max-width: 1024px) {
+  
+  .info-top-single {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  #nav-icon2 {
+    right: 35px;
+  }
+  .container {
+    padding: 0 35px;
+  }
+
+  .intro-home h2 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .intro-home h3 {
+    font-size: 19px;
+    line-height: 26px;
+  }
+
+  .section-resume {
+    width: 71%;
+    padding: 0;
+  }
+
+  .searched-single {
+    width: 35%;
+  }
+
+  .searched-single {
+    display: none;
+  }
+
+  /* .item-nav-resume:after {
+    content: "";
+    height: 4px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 90%;
+    margin: 0 auto;
+    background-color: #FFCC00;
+    visibility: hidden;
+    opacity: 0;
+  }
+  
+  .content-nav-resume-mobile .item-nav-resume.active:after {
+    visibility: visible;
+    opacity: 1;
+  } */
+}
+
+@media (max-width: 810px) {
+  .bar-top-filter-results {
+    display: block;
+  }
+
+  body.category-2  header,
+  body.tax-partido-politico header {
+    box-shadow: none !important;
+  }
+
+  /* body.category-2,
+  body.tax-partido-politico {
+    padding-top: 157px;
+  } */
+
+  .review-posts-filter {
+    flex-direction: column;
+    padding: 0;
+  }
+  .review-posts-filter .sidebar-filter {
+    position: static;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+ 
+  .review-posts-filter .wrap-sidebar-filter, 
+  .review-posts {
+    width: 100%;
+  }
+
+  .oa-filters {
+    display: none;
+  }
+
+  .content-posts-tax article {
+    width: 50%;
+  }
+
+  .tax-partido-politico h2.title-view {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .more-info .tag-org {
+    font-size: 12px;
+  }
+  .photo-name-congr h2 {
+    padding-left: 23px;
+  }
+  .info-top-single.card {
+    padding: 31px 21px;
+    margin-bottom: 35px;
+  }
+  .photo-name-congr {
+    padding-left: 0;
+  }
+  .more-info .mi-item {
+    background-position: left center !important;
+    padding-left: 50px;
+    border-bottom: 1px solid #f1f1f1 !important;
+    border-top: 0 !important;
+    padding-right: 0;
+  }
+  .swiper-tags .item-tag {
+    width: 49%;
+  }
+  .text-datos {
+    padding: 37px 0 52px
+   }
+  .intro-page-home {
+    padding-bottom: 47px;
+  }
+  .home .list-top-congresistas a {
+    width: 100%;
+    margin: 9px 0;
+  }
+
+  .list-partidos .ssw3-dyn2 .partido-item {
+    flex-basis: 49%;
+  }
+  .content-posts-tax article {
+    width: 100%;
+  }
+
+  .bar-top-congresista,
+  .intro-subtitle br,
+  .text-datos br {
+    display: none !important;
+  }
+  
+  .navigation-resume-desktop {
+    display: none;
+  }
+  /* .info-top-single {
+    border-bottom: 0;
+  } */
+  .full-nav-mobile-resume {
+    visibility: visible;
+    position: static;
+  }
+  .intro-home {
+    padding: 53px 0 2px;
+  }
+
+  .intro-home h2 {
+    font-size: 24px;
+    line-height: 30px;
+    margin-bottom: 34px;
+  }
+
+  .wrap-input-search input {
+    font-size: 14px;
+    height: 59px;
+    line-height: 59px;
+  }
+
+  .intro-home h3,
+  .intro-subtitle {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .words span {
+    font-size: 13px;
+  }
+
+  .intro-home h3 br {
+    display: none;
+  }
+
+  header .by-support .by {
+    font-size: 9px;
+  }
+
+  header .by-support .by img {
+    width: 68px;
+  }
+
+  header .by-support .support {
+    font-size: 7px;
+  }
+
+  .col-footer {
+    order: 0 !important;
+    flex-grow: initial;
+  }
+
+  .col-footer.cf1 {
+    width: 100%;
+    padding-top: 50px;
+  }
+
+  .col-footer.cf2 {
+    flex-basis: 65%;
+  }
+
+  .col-footer.cf3,
+  footer .by-foot {
+    flex-basis: 35%;
+    align-items: initial;
+  }
+
+  .flex-break,
+  .sticky-nav-resume-mobile .swiper-button {
+    display: block;
+  }
+
+  .logo-by {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  footer .by-foot {
+  
+    margin: 16px 0 0;
+  }
+  /* footer .by-foot span {
+    margin: 0 !important;
+  } */
+
+  .content-footer {
+    padding: 47px 0 64px;
+  }
+
+  .content-resume {
+    flex-direction: column;
+  }
+
+  .section-resume,
+  .searched-single {
+    width: 100%;
+  }
+
+  /* .info-top-single {
+    flex-direction: column;
+  } */
+
+  .share-single-view {
+    flex-direction: row;
+    justify-content: center;
+    position: static;
+  }
+
+  .share-single-view a {
+    /* margin: 0 6px; */
+    height: 30px;
+    margin: 0;
+    /* padding: 0; */
+    
+  }
+
+  .share-single-view a {
+    /* flex-direction: column;
+    justify-content: center; */
+    align-items: center;
+    /* text-align: center; */
+  }
+
+  .photo-name {
+    margin-bottom: 21px;
+  }
+
+  /* .info-top-single {
+    padding: 35px 0 38px;
+  } */
+
+  /* .info-top-single .tag-partido {
+    height: 27px;
+    line-height: 27px;
+    border-radius: 10px;
+    font-size: 14px;
+    padding: 0 8px;
+  } */
+
+  /* .info-top-single .photo-user {
+    margin: 0;
+  } */
+
+  /* .info-top-single h2 {
+    margin-top: 19px;
+  }
+
+  .info-top-single .by-region {
+    padding: 16px 0 9px;
+  } */
+
+  /* .share-single-view a svg {
+    margin: 0;
+  } */
+
+  /* .share-single-view span {
+    line-height: 1em;
+    display: block;
+    margin-top: 12px;
+  } */
+
+  .share-single-view a svg {
+    margin-right: 8px;
+  }
+
+  .share-single-view a:nth-child(2) {
+    margin: 0 5%;
+  }
+
+  .who-top {
+    flex-direction: column;
+  }
+
+  .who-top .wt-col {
+    width: 100%;
+  }
+
+  body.home .who-top .list-videos.wt-col {
+    margin-left: 0;
+  }
+  
+  .col-title-text {
+    display: none;
+  }
+
+  .col-title-text-mob {
+    display: block;
+    padding: 29px 0 13px;
+  }
+
+  /* .congresistas-buscados {
+    padding: 0 0 68px;
+  } */
+
+  .who-top {
+    margin-top: 25px;
+  }
+
+  /* .list-top-congresistas {
+    border-top: 1px solid #D5D5D5;
+    margin-top: 28px;
+  } */
+
+  /* .desc-informe {
+    width: 62%;
+  } */
+
+  .who-top .who-box .logo {
+    top: 11px;
+    right: 16px;
+  }
+
+  .who-top .who-box {
+    background-size: 97px auto;
+    background-position: 98% 70%;
+  }
+
+  .who-top .who-box {
+    padding-left: 11px;
+    padding-right: 11px;
+    min-height: 178px;
+  }
+
+  .who-top .who-box h3 {
+    font-size: 15px;
+  }
+
+  .list-videos {
+    margin-top: 25px;
+  }
+
+  /* .info-top-single  .photo-user {
+    width: 92px;
+    float: none;
+  }
+
+  .info-top-single h2 {
+    text-align: left;
+  } */
+
+  /* .info-top-single .more-info-share {
+    flex-direction: column;
+    padding-right: 0;
+  }
+
+  .info-top-single .more-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+  } */
+
+  /* .info-top-single .share-single-view {
+    margin-top: 39px
+  } */
+
+
+  .logo-bullets {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .foot-iri {
+    padding: 43px 0 38px;
+  }
+
+  .bar-top-filter-results {
+    display: block;
+  }
+}
+
+@media (max-width: 640px) {
+  .view-congr {
+    font-size: 19px;
+  }
+  .logo-count-congr {
+    flex-direction: column;
+    align-items: unset;
+    justify-content: center;
+    height: 77px;
+  }
+
+  .logo-count-congr img {
+    width: 29px;
+  }
+
+  .list-partidos .partido-item .congresistas {
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.1em;
+  }
+
+  .list-partidos {
+    padding-bottom: 47px;
+  }
+  #nav-resume .swiper-wrapper {
+    justify-content: left;
+  }
+
+  .wrap-input-search input {
+    padding-right: 25px;
+  }
+}
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+  .mi-item-text {
+    flex: 0 0 80px;
+  }
+  
+}
+
+@media (max-width: 420px) {
+
+  #nav-icon2 {
+    right: 15px;
+}
+  
+
+  /* .card {
+    padding-right: 15px;
+    padding-left: 15px;
+  } */
+
+  .item-timeline:after {
+    left: calc(50% - 35px);
+  }
+
+  .item-timeline:before {
+    left: calc(50% - 45px);
+  }
+
+  .timeline-cargo {
+    width: 145px;
+  }
+}

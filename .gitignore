@@ -1,0 +1,59 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon\r
+Desktop.ini
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+yarn.lock
+pnpm-lock.yaml
+
+# PHP / Composer
+vendor/
+composer.lock
+
+# Logs
+*.log
+wp-content/debug.log
+
+# Backups / archives / temp
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.tmp
+*.bak
+*.old
+
+# WordPress configuration (keep sample, ignore real configs)
+wp-config.php
+wp-config-local.php
+
+# WordPress content (cache, backups, uploads, upgrades)
+wp-content/advanced-cache.php
+wp-content/backup-*
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/
+wp-content/wp-cache-config.php
+wp-content/ai1wm-backups/
+wp-snapshots/
+
+# Misc
+sitemap.xml
+sitemap.xml.gz
+readme.html
+
+

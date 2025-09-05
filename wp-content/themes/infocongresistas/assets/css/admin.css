@@ -1,0 +1,7 @@
+.column-post_rating .rtng-star {
+  display: inline-block;
+}
+
+.column-post_rating .rtng-star .dashicons {
+  color: #ffcc00;
+}
